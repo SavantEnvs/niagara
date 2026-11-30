@@ -1,0 +1,12 @@
+project: savantenvs/niagara
+target: scene-cache
+
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_scene_cache
+    libfuzzer: true
+    max_length: 1048576
+    timeout: 5
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/scene-cache/testsuite

@@ -1,0 +1,12 @@
+project: savantenvs/niagara
+target: dds-texture
+
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_dds_texture
+    libfuzzer: true
+    max_length: 1048576
+    timeout: 5
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/dds-texture/testsuite

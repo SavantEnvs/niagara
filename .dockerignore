@@ -1,0 +1,9 @@
+# .dockerignore for the commit-image build: the full repo (incl. .git) goes in; only local build
+# artifacts stay out. build.sh produces its outputs under /mayhem/mayhem/out at build time.
+mayhem/out/
+*.o
+*.a
+*.so
+.DS_Store
+*.swp
+*~
